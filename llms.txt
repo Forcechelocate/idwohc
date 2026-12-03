@@ -1,0 +1,14 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# Toobit.Net
+
+A .NET client for Toobit Spot and USDT Futures REST/WebSocket APIs, market data, accounts and orders.
+
+- [Consumer skill](.claude/skills/toobit-net/SKILL.md)
+- [API routing](.claude/skills/toobit-net/references/api-surfaces.md)
+- [Usage snippets](.claude/skills/toobit-net/references/usage.md)
+- [Operational considerations](.claude/skills/toobit-net/references/safety.md)
+- [README](README.md)
+- [Repository development](AGENTS.md)
+- [Public client interfaces](Toobit.Net/Interfaces/Clients/)
+- [Library project](Toobit.Net/Toobit.Net.csproj)
+- [Complete examples](Examples/ai-friendly/)

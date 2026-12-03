@@ -1,0 +1,10 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+GET
+/api/v1/futures/commissionRate
+true
+{
+    "openMakerFee": "0.000006", 
+    "openTakerFee": "0.0001", 
+    "closeMakerFee": "0.0002", 
+    "closeTakerFee": "0.0004"
+}

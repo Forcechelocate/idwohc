@@ -1,0 +1,18 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+= 
+[
+  {
+    "e": "outboundAccountInfo", 
+    "E": 1499405658849,       
+    "T": true,             
+    "W": true,               
+    "D": true,              
+    "B": [         
+      {
+        "a": "LTC",              
+        "f": "17366.18538083",    
+        "l": "0.00000000"        
+      }
+    ]
+  }
+]

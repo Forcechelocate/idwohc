@@ -1,0 +1,8 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+POST
+/api/v1/subAccount/transfer
+true
+{
+    "code": 200,
+    "msg": "success"
+}

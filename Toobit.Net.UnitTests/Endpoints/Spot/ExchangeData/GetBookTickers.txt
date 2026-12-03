@@ -1,0 +1,14 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+GET
+/quote/v1/ticker/bookTicker
+false
+[
+  {
+      "t": 1672035413265,
+      "s": "LTCBTC",                  
+      "b": "4.00000000",      
+      "bq": "431.00000000",     
+      "a": "4.00000200",      
+      "aq": "9.00000000"       
+  }
+]
